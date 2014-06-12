@@ -5,7 +5,7 @@ Player selects outcome of each match in the group stage: win, loss, draw. Winner
 | Item | Points |
 | ----- | ------ |
 | **Stage one** |
-| Correct match outcome stage one | 1 |
+| Correct match outcome | 1 |
 | Winner of group | 2 |
 | Picking both qualifying teams | 4 |
 | Correct order of qualifiers (winner/runner-up | 4 |

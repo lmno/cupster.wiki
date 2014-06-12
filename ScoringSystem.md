@@ -10,4 +10,11 @@ Player selects outcome of each match in the group stage: win, loss, draw. Winner
 | Picking both qualifying teams | 4 |
 | Correct order of qualifiers (winner/runner-up | 4 |
 |   |
-
+| **Stage two** |
+| Winner of round of 16 | 8 |
+| Winner of quarter-final | 16 |
+| Winner of semi-final | 32 |
+|    |
+| **Finals* |
+| Winner of bronse final | 16 |
+| Winner of final | 32 |

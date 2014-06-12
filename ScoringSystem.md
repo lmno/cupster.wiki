@@ -15,6 +15,6 @@ Player selects outcome of each match in the group stage: win, loss, draw. Winner
 | Winner of quarter-final | 16 |
 | Winner of semi-final | 32 |
 |    |
-| **Finals* |
+| **Finals** |
 | Winner of bronse final | 16 |
 | Winner of final | 32 |

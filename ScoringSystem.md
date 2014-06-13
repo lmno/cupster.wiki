@@ -6,9 +6,8 @@ Player selects outcome of each match in the group stage: win, loss, draw. Winner
 | ----- | ------ |
 | **Stage one** |
 | Correct match outcome (win/loss/draw) | 1 |
-| Winner of group | 2 |
-| Picking both qualifying teams | 4 |
-| Correct order of qualifiers (winner/runner-up) | 4 |
+| For each correct qualifying team | 2 |
+| Correct order of qualifiers (winner/runner-up) | 2 |
 |   |
 | **Stage two** |
 | Winner of round of 16 | 8 |
